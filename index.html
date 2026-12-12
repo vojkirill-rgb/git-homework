@@ -3,32 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <title>Визитка — Войтович Кирилл</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .subtitle {
+      text-align: center;
+      font-style: italic;
+      color: #4a5568;
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>Войтович Кирилл</h1>
-    <p>Опыт в IT и аналитике, интерес к мотоциклам, фотографии и развитию в тестировании (QA).</p>
+    <h1 id="main-title">Войтович Кирилл</h1>
+    <p class="subtitle">Опыт в IT и аналитике, интерес к мотоциклам, фотографии и развитию в тестировании (QA).</p>
     <nav>
-      <a href="index.html">Главная</a> |
-      <a href="pages/contact.html">Контакты</a> |
-      <a href="pages/gallery.html">Галерея</a>
+      <a class="nav-link" href="index.html">Главная</a> |
+      <a class="nav-link" href="pages/contact.html">Контакты</a> |
+      <a class="nav-link" href="pages/gallery.html">Галерея</a>
     </nav>
   </header>
 
-  <hr>
-
   <main>
-    <section>
+    <section class="card">
       <h2>О себе</h2>
       <img src="photo/222.jpg" alt="Фото с мотоциклом" width="250">
-      <p>
+      <p style="text-align: justify;">
         Работаю в сфере бизнес-анализа и разработки баз данных, параллельно прохожу курс QA Manual в Hillel.<br>
         Ценю системный подход, точность в деталях и понятную документацию.
       </p>
       <img src="photo/111.jpg" alt="Иллюстрация с шариком" width="200">
     </section>
 
-    <section>
+    <section class="card">
       <h2>Ключевые навыки и интересы</h2>
       <ul>
         <li><strong>Анализ и базы данных:</strong> SQL, PL/SQL, разбор требований и тест-кейсов</li>
@@ -39,16 +45,14 @@
       <h3>Приоритеты в обучении</h3>
       <ol>
         <li>Уверенная практика в Git и работе с репозиториями</li>
-        <li>Понимание верстки и структуры веб-страниц (HTML)</li>
+        <li>Понимание верстки и структуры веб-страниц (HTML + CSS)</li>
         <li>Применение тест-дизайна и проверки веб-приложений</li>
       </ol>
     </section>
   </main>
 
-  <hr>
-
   <footer>
-    <p>Учебный проект по уроку №54 (HTML).</p>
+    <p>Учебный проект по уроку №55 (CSS).</p>
   </footer>
 </body>
 </html>

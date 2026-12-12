@@ -3,21 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <title>Контакты</title>
+  <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
   <header>
-    <h1>Контакты</h1>
+    <h1 id="main-title">Контакты</h1>
     <nav>
-      <a href="../index.html">Главная</a> |
-      <a href="contact.html">Контакты</a> |
-      <a href="gallery.html">Галерея</a>
+      <a class="nav-link" href="../index.html">Главная</a> |
+      <a class="nav-link" href="contact.html">Контакты</a> |
+      <a class="nav-link" href="gallery.html">Галерея</a>
     </nav>
   </header>
 
-  <hr>
-
   <main>
-    <section>
+    <section class="card">
       <h2>Как связаться</h2>
       <ul>
         <li>Город: Днепр</li>
@@ -26,7 +25,7 @@
       </ul>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Форма обратной связи</h2>
       <form action="#" method="get">
         <p>
@@ -53,10 +52,8 @@
     </section>
   </main>
 
-  <hr>
-
   <footer>
-    <p><a href="../index.html">Вернуться на главную</a></p>
+    <p><a class="nav-link" href="../index.html">Вернуться на главную</a></p>
   </footer>
 </body>
 </html>
